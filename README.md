@@ -16,6 +16,8 @@ An open source type 1 diabetes management stack, built by Eric and Kaitlin along
 
 The bedside display, rendered from its enclosure's CAD model; the screen is drawn by the same code the Pi runs. Build it with [`docs/ASSEMBLY.md`](docs/ASSEMBLY.md).
 
+The same display drawn apart, with what feeds it, on [one plate](docs/drawings/plate.svg) with a [numbered key](docs/drawings/README.md).
+
 - `lightkeeper`: reads the latest glucose from a self-hosted Nightscout site using a read-only token, and turns it into a short plain-text status (IN RANGE, LOW, URGENT LOW, HIGH, URGENT HIGH, STALE, NO DATA) sized for a small e-ink screen.
 - Old or future-dated readings always show as **STALE - DO NOT TRUST**, never as a current number.
 - If Nightscout goes down, the display degrades to the last good reading, which then ages into STALE on its own instead of freezing. When it fails, one line on stderr names the link that failed and the setting to check, once per change; the screen text itself is unchanged.
