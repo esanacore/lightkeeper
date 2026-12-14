@@ -8,6 +8,7 @@ This project follows semantic versioning.
 
 ### Added
 
+- A plate, `docs/drawings/plate.svg`: the bedside display drawn apart, and what feeds it, in the manner of an antique patent drawing, with a numbered key in `docs/drawings/README.md` (Engineering Constitution 1.57.0, ADR-0008). The agent instruction files and the pull request template now ask for the drawings to be kept current. The dimensioned drawing set for the enclosure is not made yet (`TODO.md`).
 - A parametric bedside enclosure (`hardware/enclosure/bedside.scad`, OpenSCAD): a front bezel that holds the HAT's glass (the HAT has no mounting holes), a 15 degree plinth, and a back cover with an engraved "secondary display, not a medical device, confirm on the primary app" label. Print-ready, watertight STLs and six renders that show the real screen from the rasterizer. Every dimension cites its source; the few the official drawings omit are marked VERIFY.
 - `docs/BOM.md`, generated from `hardware/bom/bom.csv` with per-build subtotals, and `docs/ASSEMBLY.md`, a print-and-assemble guide with the renders.
 - Diagrams: how a reading becomes a word (classification), one refresh cycle, deployment, and Home Assistant availability (`assets/diagrams/`), plus a pinout of the header pins the HAT uses.
