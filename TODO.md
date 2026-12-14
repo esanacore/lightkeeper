@@ -146,6 +146,7 @@ From `docs/COMMUNITY_RESEARCH.md` (October 2026):
 - [ ] Kaitlin reviews `docs/SAFETY.md` (including HAZ-014 to HAZ-016, and the desktop window and the Android app, the two display devices added on 2026-10-28, with their residual risks) and the default thresholds, signs the ADR-0011 section of `docs/SAFETY_REVIEW.md` (D6), and looks at the before/after panel contact sheets at six sizes before a bedside panel is relied on (the sheets are not in the repository; attach them to the pull request). One trade-off to look at: at 296x128 the IN RANGE screen with `Nightscout unreachable` draws the number at scale 3 instead of 4 so the age keeps scale 3.
 - [x] Publish `demo.html` on GitHub Pages and link it from the README's Demo section (2026-10-24, `pages.yml`).
 - [x] Add a version line to the README (approved and added 2026-10-24).
+- [ ] Dimensioned drawing set for the bedside enclosure, generated from `hardware/enclosure/bedside.scad`: a sheet for the bezel, a sheet for the back cover and an assembly sheet with a parts list, linked from the `## Drawing set` section of `docs/drawings/README.md` (`constitution/DOCUMENTATION.md`, "The Drawing Set"). Until then `check_drawings.sh --strict` fails with one `physical` finding.
 
 ## Nice-to-Have
 
