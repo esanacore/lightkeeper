@@ -119,6 +119,7 @@ From `docs/COMMUNITY_RESEARCH.md` (October 2026):
 
 ## Testing
 
+- [ ] Run the next hands-on device test as a guided manual trial (`constitution/TESTING.md`, "Guided Manual Trials", new in constitution 1.58.0): simulated device first where there is one, one step at a time, with a saved record the agent checks against each Pass. Start from `constitution/templates/docs/MANUAL_TRIAL.md`, and keep the raw record in a git-ignored folder.
 - [ ] GAP-001: hardware-in-the-loop check for the e-paper panel (FR-007).
 - [~] GAP-002: Home Assistant integration tests (FR-008). Fake-broker tests cover the protocol, now four sensors, and every HAZ-013 mitigation (2026-10-26); a real Home Assistant check remains.
 - [~] GAP-004: multi-day `--watch` soak test for memory growth and clock drift. Accelerated three-day soak in the suite (2026-10-25, `tests/test_soak.py`); still to do: a real multi-day run on the Pi once it exists. See the soak item under Technical Debt.
